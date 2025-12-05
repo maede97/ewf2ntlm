@@ -1,0 +1,3 @@
+pycryptodome
+pytsk3
+libewf-python
